@@ -7,7 +7,17 @@
 
 ## 📱 Screenshots
 
+| Home | Map |
+|------|-----|
+| ![Home](screenshots/home.png) | ![Map](screenshots/map.png) |
 
+| Eco Stats | Pit Stop |
+|-----------|----------|
+| ![Eco](screenshots/ecostats.png) | ![PitStop](screenshots/pitstop.png) |
+
+| Buddy System |
+|--------------|
+| ![Buddy](screenshots/buddy.png) |
 
 ---
 
