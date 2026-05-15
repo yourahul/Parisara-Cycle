@@ -7,19 +7,16 @@
 
 ## 📱 Screenshots
 
-| Home | Map |
-|------|-----|
-| ![Home](screenshots/home.png) | ![Map](screenshots/map.png) |
+<p align="center">
+  <img src="screenshots/home.png" width="200"/>
+  <img src="screenshots/map.png" width="200"/>
+  <img src="screenshots/ecostats.png" width="200"/>
+</p>
 
-| Eco Stats | Pit Stop |
-|-----------|----------|
-| ![Eco](screenshots/ecostats.png) | ![PitStop](screenshots/pitstop.png) |
-
-| Buddy System |
-|--------------|
-| ![Buddy](screenshots/buddy.png) |
-
----
+<p align="center">
+  <img src="screenshots/pitstop.png" width="200"/>
+  <img src="screenshots/buddy.png" width="200"/>
+</p>
 
 ## 🌟 Features
 
